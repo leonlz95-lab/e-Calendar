@@ -1,0 +1,6 @@
+{
+  "name": "e-Calendar",
+  "description": "Shared Calendar System for Jabatan Perancang Bandar dan Wilayah Sabah",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
